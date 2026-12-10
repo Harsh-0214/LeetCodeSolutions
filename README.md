@@ -6,3 +6,4 @@ My solutions, grouped by pattern.
 |---|---|---|---|---|
 | 1 | [Two Sum](01-arrays-and-hashing/0001-two-sum.py) | Easy | Arrays & Hashing | Not reviewed |
 | 217 | [Contains Duplicate](01-arrays-and-hashing/0217-contains-duplicate.py) | Easy | Arrays & Hashing | Passed review |
+| 242 | [Valid Anagram](01-arrays-and-hashing/0242-valid-anagram.py) | Easy | Arrays & Hashing | Passed review |
