@@ -1,0 +1,8 @@
+# LeetCode Solutions
+
+My solutions, grouped by pattern.
+
+| # | Problem | Difficulty | Pattern | Review |
+|---|---|---|---|---|
+| 1 | [Two Sum](01-arrays-and-hashing/0001-two-sum.py) | Easy | Arrays & Hashing | Not reviewed |
+| 217 | [Contains Duplicate](01-arrays-and-hashing/0217-contains-duplicate.py) | Easy | Arrays & Hashing | Passed review |
