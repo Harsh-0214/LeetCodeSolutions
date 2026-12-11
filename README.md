@@ -8,3 +8,4 @@ My solutions, grouped by pattern.
 | 49 | [Group Anagrams](01-arrays-and-hashing/0049-group-anagrams.py) | Medium | Arrays & Hashing | Passed review |
 | 217 | [Contains Duplicate](01-arrays-and-hashing/0217-contains-duplicate.py) | Easy | Arrays & Hashing | Passed review |
 | 242 | [Valid Anagram](01-arrays-and-hashing/0242-valid-anagram.py) | Easy | Arrays & Hashing | Passed review |
+| 347 | [Top K Frequent Elements](01-arrays-and-hashing/0347-top-k-frequent-elements.py) | Medium | Arrays & Hashing | Passed review |
